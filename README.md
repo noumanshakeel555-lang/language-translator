@@ -66,7 +66,6 @@ language-translator/
 
 1. Clone the repository:
 
-```bash
 git clone https://github.com/your-username/language-translator.git
 cd language-translator
 
